@@ -15,7 +15,7 @@ import net.runelite.client.eventbus.EventBus;
 import net.runelite.client.eventbus.Subscribe;
 
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 @Slf4j
 public class InteractingNpcTracker implements PluginLifecycleComponent
 {

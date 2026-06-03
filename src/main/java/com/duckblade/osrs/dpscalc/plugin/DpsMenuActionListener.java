@@ -15,13 +15,13 @@ import javax.swing.SwingUtilities;
 import lombok.RequiredArgsConstructor;
 import net.runelite.api.Client;
 import net.runelite.api.MenuAction;
-import net.runelite.api.NPC;
+import net.runelite.api.NPCComposition;
 import net.runelite.api.events.MenuEntryAdded;
 import net.runelite.client.eventbus.EventBus;
 import net.runelite.client.eventbus.Subscribe;
 
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 public class DpsMenuActionListener implements PluginLifecycleComponent
 {
 
@@ -57,8 +57,9 @@ public class DpsMenuActionListener implements PluginLifecycleComponent
 	{
 		if (MenuAction.of(e.getType()) == MenuAction.EXAMINE_NPC)
 		{
-			NPC npc = client.getCachedNPCs()[e.getIdentifier()];
-			int npcId = npc.getId();
+//			NPC npc = client.getCachedNPCs()[e.getIdentifier()];
+			NPCComposition npccomp = client.getNpcDefinition(e.getIdentifier());
+			int npcId = npccomp.getId();
 
 			NpcData npcData = npcDataProvider.getById(npcId);
 			if (npcData != null)

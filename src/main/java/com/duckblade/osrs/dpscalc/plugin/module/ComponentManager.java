@@ -19,7 +19,7 @@ import net.runelite.client.events.ConfigChanged;
  * instead of the DpsCalcPlugin class handling everything.
  */
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 @Slf4j
 public class ComponentManager
 {

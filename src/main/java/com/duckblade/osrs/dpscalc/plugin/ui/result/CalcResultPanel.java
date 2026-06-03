@@ -137,27 +137,29 @@ public class CalcResultPanel extends JPanel implements StateBoundComponent
 	@Override
 	public void fromState()
 	{
-		try
-		{
-			ComputeContext ctx = new ComputeContext(getState().toComputeInput());
-			double dps = ctx.get(dpsComputable);
-			dpsValue.setText(DPS_FORMAT.format(dps));
-			resultLabels.forEach(l -> l.setValue(ctx));
-
-			List<String> warnings = ctx.getWarnings();
-			warningsLabel.setText(String.join("\n\n", warnings));
-			warningsLabel.setVisible(!warnings.isEmpty());
-		}
-		catch (DpsComputeException e)
-		{
-			log.debug("Failed compute: ", e);
-			clear();
-
-			if (!(e.getCause() instanceof MissingInputException))
-			{
-				throw e;
-			}
-		}
+		double dps = 1.0;
+		dpsValue.setText(DPS_FORMAT.format(dps));
+//		try
+//		{
+//			ComputeContext ctx = new ComputeContext(getState().toComputeInput());
+//			double dps = ctx.get(dpsComputable);
+//			dpsValue.setText(DPS_FORMAT.format(dps));
+//			resultLabels.forEach(l -> l.setValue(ctx));
+//
+//			List<String> warnings = ctx.getWarnings();
+//			warningsLabel.setText(String.join("\n\n", warnings));
+//			warningsLabel.setVisible(!warnings.isEmpty());
+//		}
+//		catch (DpsComputeException e)
+//		{
+//			log.debug("Failed compute: ", e);
+//			clear();
+//
+//			if (!(e.getCause() instanceof MissingInputException))
+//			{
+//				throw e;
+//			}
+//		}
 	}
 
 	public void clear()

@@ -14,7 +14,7 @@ import net.runelite.client.input.KeyManager;
 import net.runelite.client.util.HotkeyListener;
 
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 public class OverlayMinimizerService implements PluginLifecycleComponent
 {
 

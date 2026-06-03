@@ -16,12 +16,14 @@ import lombok.extern.slf4j.Slf4j;
 
 @Slf4j
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 public class WikiNpcDataProvider implements NpcDataProvider
 {
 
-	private static final String NPC_STATS_URL = "npcs.min.json";
-	private static final String NPC_BASE_IDS_URL = "npc-base-ids.min.json";
+	private static final String NPC_STATS_URL = "equipment.json";
+	private static final String NPC_BASE_IDS_URL = "monsters.json";
+//	private static final String NPC_STATS_URL = "npcs.min.json";
+//	private static final String NPC_BASE_IDS_URL = "npc-base-ids.min.json";
 
 	private final Gson gson;
 	private final WikiDataLoader wikiDataLoader;

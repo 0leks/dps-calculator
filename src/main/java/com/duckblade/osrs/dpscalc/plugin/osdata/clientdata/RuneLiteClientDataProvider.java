@@ -1,12 +1,5 @@
 package com.duckblade.osrs.dpscalc.plugin.osdata.clientdata;
 
-import com.duckblade.osrs.dpscalc.calc.model.AttackStyle;
-import com.duckblade.osrs.dpscalc.calc.model.DefenderAttributes;
-import com.duckblade.osrs.dpscalc.calc.model.DefensiveBonuses;
-import com.duckblade.osrs.dpscalc.calc.model.ItemStats;
-import com.duckblade.osrs.dpscalc.calc.model.Prayer;
-import com.duckblade.osrs.dpscalc.calc.model.Skills;
-import com.duckblade.osrs.dpscalc.calc.model.Spell;
 import com.duckblade.osrs.dpscalc.plugin.config.DpsCalcConfig;
 import com.duckblade.osrs.dpscalc.plugin.osdata.wiki.ItemStatsProvider;
 import com.duckblade.osrs.dpscalc.plugin.osdata.wiki.NpcData;
@@ -34,7 +27,7 @@ import net.runelite.api.Varbits;
 import net.runelite.client.plugins.slayer.SlayerPluginService;
 
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 public class RuneLiteClientDataProvider implements ClientDataProvider
 {
 
@@ -148,7 +141,7 @@ public class RuneLiteClientDataProvider implements ClientDataProvider
 	public Skills getNpcTargetSkills()
 	{
 		NpcData lastInteracted = interactingNpcTracker.getLastInteracted();
-		return lastInteracted == null ? null : lastInteracted.getSkills();
+		return lastInteracted == null ? null : lastInteracted.skills;
 	}
 
 	@Override

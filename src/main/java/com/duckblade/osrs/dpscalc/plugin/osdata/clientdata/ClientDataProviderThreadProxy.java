@@ -10,7 +10,7 @@ import net.runelite.api.GameState;
 import net.runelite.client.callback.ClientThread;
 
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 public class ClientDataProviderThreadProxy
 {
 

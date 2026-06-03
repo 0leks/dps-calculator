@@ -20,7 +20,7 @@ import net.runelite.client.party.WSClient;
 import net.runelite.client.party.events.UserPart;
 
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 public class PartyDpsService implements PluginLifecycleComponent
 {
 

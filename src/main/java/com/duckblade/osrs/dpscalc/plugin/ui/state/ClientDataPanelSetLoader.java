@@ -7,7 +7,7 @@ import lombok.RequiredArgsConstructor;
 import net.runelite.client.callback.ClientThread;
 
 @Singleton
-@RequiredArgsConstructor(onConstructor = @__(@Inject))
+@RequiredArgsConstructor
 public class ClientDataPanelSetLoader
 {
 

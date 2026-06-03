@@ -16,7 +16,8 @@ import okhttp3.ResponseBody;
 public class WikiDataLoader
 {
 
-	private static final String BASE_URL = "https://raw.githubusercontent.com/LlemonDuck/runelite-wiki-scraper/wiki-data-v2/";
+//	private static final String BASE_URL = "https://raw.githubusercontent.com/LlemonDuck/runelite-wiki-scraper/wiki-data-v2/";
+	private static final String BASE_URL = "https://raw.githubusercontent.com/weirdgloop/osrs-dps-calc/refs/heads/main/cdn/json/";
 
 	private final OkHttpClient okHttpClient;
 

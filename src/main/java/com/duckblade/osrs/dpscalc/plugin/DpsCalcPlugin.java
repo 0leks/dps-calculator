@@ -1,6 +1,5 @@
 package com.duckblade.osrs.dpscalc.plugin;
 
-import com.duckblade.osrs.dpscalc.calc.DpsComputeModule;
 import com.duckblade.osrs.dpscalc.plugin.config.DpsCalcConfig;
 import com.duckblade.osrs.dpscalc.plugin.module.ComponentManager;
 import com.duckblade.osrs.dpscalc.plugin.module.DpsPluginModule;
@@ -13,9 +12,11 @@ import com.google.inject.Provides;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Executors;
 import javax.inject.Singleton;
+import javax.inject.Inject;
 import javax.swing.SwingUtilities;
 import lombok.extern.slf4j.Slf4j;
 import net.runelite.client.config.ConfigManager;
+import net.runelite.client.events.ConfigChanged;
 import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDependency;
 import net.runelite.client.plugins.PluginDescriptor;
